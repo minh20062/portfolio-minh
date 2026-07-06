@@ -1,0 +1,34 @@
+<svg width="520" height="520" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="520" height="520" rx="36" fill="#101827"/>
+    <circle cx="390" cy="116" r="116" fill="#2563EB" opacity="0.32"/>
+    <circle cx="120" cy="398" r="132" fill="#10B981" opacity="0.2"/>
+    <circle cx="260" cy="250" r="190" fill="url(#paint0_radial)" opacity="0.75"/>
+    <path d="M132 414C150 337 193 294 260 294C327 294 370 337 388 414H132Z" fill="#1E293B"/>
+    <path d="M156 414C173 358 207 330 260 330C313 330 347 358 364 414H156Z" fill="url(#paint1_linear)"/>
+    <circle cx="260" cy="216" r="82" fill="#F8CBA6"/>
+    <path d="M180 201C182 134 220 92 280 96C337 100 366 137 362 198C339 167 306 151 264 151C229 151 201 168 180 201Z" fill="#111827"/>
+    <path d="M185 203C201 165 229 146 270 146C312 146 341 164 358 199C356 137 324 107 263 108C210 109 184 140 185 203Z" fill="#1F2937"/>
+    <path d="M212 229C224 243 238 250 253 250C271 250 287 243 300 229" stroke="#7C2D12" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="226" cy="213" r="7" fill="#111827"/>
+    <circle cx="298" cy="213" r="7" fill="#111827"/>
+    <path d="M250 224L242 240H260" stroke="#C47B52" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M199 311L260 374L321 311C304 300 284 294 260 294C236 294 216 300 199 311Z" fill="#FFFFFF"/>
+    <path d="M218 336L260 374L302 336V414H218V336Z" fill="#2563EB"/>
+    <rect x="78" y="86" width="96" height="42" rx="14" fill="#0F172A" stroke="#334155"/>
+    <text x="102" y="113" fill="#38BDF8" font-family="Inter, Arial" font-size="18" font-weight="700">&lt;/&gt;</text>
+    <rect x="344" y="352" width="108" height="48" rx="16" fill="#0F172A" stroke="#334155"/>
+    <text x="371" y="382" fill="#10B981" font-family="Inter, Arial" font-size="18" font-weight="700">AI</text>
+    <path d="M90 290H150" stroke="#38BDF8" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+    <path d="M370 266H438" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" opacity="0.75"/>
+    <defs>
+        <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 250) rotate(90) scale(190)">
+            <stop stop-color="#38BDF8" stop-opacity="0.26"/>
+            <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="paint1_linear" x1="156" y1="330" x2="364" y2="414" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#1D4ED8"/>
+            <stop offset="0.55" stop-color="#2563EB"/>
+            <stop offset="1" stop-color="#38BDF8"/>
+        </linearGradient>
+    </defs>
+</svg>

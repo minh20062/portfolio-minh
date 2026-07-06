@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion AI Chatbot Demo</title>
+    <style>
+        body { margin: 0; background: #0f172a; color: #e5edf8; font-family: Arial, sans-serif; line-height: 1.6; }
+        main { width: min(100% - 32px, 1000px); margin: 40px auto; }
+        .shell { border: 1px solid rgba(255,255,255,.1); border-radius: 24px; overflow: hidden; background: #111827; box-shadow: 0 22px 60px rgba(2,6,23,.28); }
+        header { padding: 28px; background: linear-gradient(135deg, #2563eb, #38bdf8); color: white; }
+        h1 { margin: 0; font-size: 34px; }
+        .content { display: grid; grid-template-columns: 1fr 1.1fr; gap: 24px; padding: 28px; }
+        .card { padding: 22px; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; background: #1e293b; }
+        .chat { display: grid; gap: 14px; }
+        .bubble { max-width: 82%; padding: 12px 14px; border-radius: 16px; background: #334155; }
+        .bot { background: rgba(56,189,248,.16); border: 1px solid rgba(56,189,248,.28); }
+        .user { margin-left: auto; background: #2563eb; color: white; }
+        .tag { display: inline-block; margin: 6px 6px 0 0; padding: 6px 10px; border-radius: 999px; background: rgba(16,185,129,.16); color: #10b981; font-weight: 700; font-size: 13px; }
+        a { color: #38bdf8; }
+        @media (max-width: 760px) { .content { grid-template-columns: 1fr; } h1 { font-size: 28px; } }
+    </style>
+</head>
+<body>
+    <main>
+        <article class="shell">
+            <header>
+                <h1>Fashion AI Chatbot</h1>
+                <p>Demo preview cho workflow tư vấn sản phẩm bằng AI, n8n, Cloudinary và Messenger API.</p>
+            </header>
+            <section class="content">
+                <div class="card">
+                    <h2>Core Flow</h2>
+                    <p>Người dùng gửi nhu cầu, chatbot phân tích mục tiêu, gợi ý combo quần áo thể thao hoặc thực phẩm bổ sung, sau đó trả về hình ảnh và thông tin sản phẩm.</p>
+                    <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">n8n</span><span class="tag">Cloudinary</span><span class="tag">Messenger API</span>
+                    <p><a href="../../index.html#projects">Quay lại portfolio</a></p>
+                </div>
+                <div class="card chat" aria-label="Mô phỏng hội thoại chatbot">
+                    <div class="bubble bot">Xin chào Minh, bạn đang tìm outfit cho mục tiêu nào?</div>
+                    <div class="bubble user">Mình cần đồ chạy bộ nhẹ và thoáng.</div>
+                    <div class="bubble bot">Mình đề xuất áo dry-fit, quần short co giãn và whey isolate sau buổi tập. Bạn muốn tông màu tối hay sáng?</div>
+                    <div class="bubble user">Tông tối, đơn giản.</div>
+                    <div class="bubble bot">Đã chọn combo đen/xanh navy, phù hợp chạy bộ buổi tối và dễ phối giày trắng.</div>
+                </div>
+            </section>
+        </article>
+    </main>
+</body>
+</html>

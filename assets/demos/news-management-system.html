@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Management System Demo</title>
+    <style>
+        body { margin: 0; background: #f7fbff; color: #0f172a; font-family: Arial, sans-serif; line-height: 1.6; }
+        main { width: min(100% - 32px, 1100px); margin: 40px auto; }
+        .dashboard { border: 1px solid #dbe7f5; border-radius: 24px; overflow: hidden; background: white; box-shadow: 0 18px 48px rgba(15,23,42,.1); }
+        header { padding: 26px; background: #0f172a; color: white; }
+        h1, h2 { margin: 0; }
+        .grid { display: grid; grid-template-columns: 230px 1fr; min-height: 420px; }
+        aside { padding: 24px; background: #eff6ff; }
+        aside a, .nav-item { display: block; margin-bottom: 12px; padding: 10px 12px; border-radius: 12px; color: #1d4ed8; text-decoration: none; font-weight: 700; }
+        section { padding: 24px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+        th, td { padding: 14px; border-bottom: 1px solid #e5e7eb; text-align: left; }
+        th { color: #475569; font-size: 13px; text-transform: uppercase; }
+        .status { padding: 6px 10px; border-radius: 999px; background: #dcfce7; color: #15803d; font-weight: 700; font-size: 13px; }
+        @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <main>
+        <article class="dashboard">
+            <header>
+                <h1>News Management System</h1>
+                <p>Java Servlet, JSP, Bootstrap và MySQL theo mô hình quản lý bài viết.</p>
+            </header>
+            <div class="grid">
+                <aside>
+                    <a href="../../index.html#projects">Portfolio</a>
+                    <span class="nav-item">Articles</span>
+                    <span class="nav-item">Categories</span>
+                    <span class="nav-item">Authors</span>
+                </aside>
+                <section>
+                    <h2>Article Dashboard</h2>
+                    <p>Màn hình mô phỏng danh sách tin tức, trạng thái xuất bản và thao tác quản trị.</p>
+                    <table>
+                        <thead><tr><th>Title</th><th>Category</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td>Xu hướng AI trong giáo dục</td><td>Technology</td><td><span class="status">Published</span></td></tr>
+                            <tr><td>Thiết kế web responsive</td><td>Frontend</td><td><span class="status">Published</span></td></tr>
+                            <tr><td>Java Servlet MVC</td><td>Backend</td><td><span class="status">Published</span></td></tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+        </article>
+    </main>
+</body>
+</html>

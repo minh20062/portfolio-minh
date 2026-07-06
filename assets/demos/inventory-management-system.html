@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System Demo</title>
+    <style>
+        body { margin: 0; background: #0f172a; color: #e5edf8; font-family: Arial, sans-serif; line-height: 1.6; }
+        main { width: min(100% - 32px, 1080px); margin: 40px auto; }
+        .app { border: 1px solid rgba(255,255,255,.1); border-radius: 24px; padding: 28px; background: #111827; box-shadow: 0 22px 60px rgba(2,6,23,.28); }
+        h1 { margin: 0; font-size: 34px; }
+        .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 28px 0; }
+        .card { padding: 22px; border: 1px solid rgba(255,255,255,.1); border-radius: 18px; background: #1e293b; }
+        strong { display: block; color: #38bdf8; font-size: 32px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 14px; border-bottom: 1px solid rgba(255,255,255,.08); text-align: left; }
+        th { color: #94a3b8; font-size: 13px; text-transform: uppercase; }
+        a { color: #38bdf8; }
+        @media (max-width: 760px) { .cards { grid-template-columns: 1fr; } h1 { font-size: 28px; } }
+    </style>
+</head>
+<body>
+    <main>
+        <article class="app">
+            <h1>Inventory Management System</h1>
+            <p>Demo preview cho hệ thống quản lý kho bằng Java Servlet, JSP, Bootstrap và MySQL.</p>
+            <p><a href="../../index.html#projects">Quay lại portfolio</a></p>
+            <section class="cards" aria-label="Chỉ số tồn kho">
+                <div class="card"><span>Total Products</span><strong>128</strong></div>
+                <div class="card"><span>Low Stock</span><strong>14</strong></div>
+                <div class="card"><span>Monthly Orders</span><strong>342</strong></div>
+            </section>
+            <section class="card">
+                <h2>Recent Stock Movement</h2>
+                <table>
+                    <thead><tr><th>Product</th><th>Type</th><th>Quantity</th></tr></thead>
+                    <tbody>
+                        <tr><td>Wireless Keyboard</td><td>Import</td><td>35</td></tr>
+                        <tr><td>USB-C Hub</td><td>Export</td><td>12</td></tr>
+                        <tr><td>Monitor Stand</td><td>Import</td><td>20</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </article>
+    </main>
+</body>
+</html>

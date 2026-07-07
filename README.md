@@ -1,6 +1,8 @@
-# Personal Portfolio Landing Page(portfolio-minh-five.vercel.app)
+# Personal Portfolio Landing Page
 
 Portfolio cá nhân của Nguyễn Hoàng Minh, Software Developer định hướng Front-end, Java Web và AI automation. Website được xây dựng theo dạng static landing page, tập trung vào UI hiện đại, responsive tốt, semantic HTML, accessibility và khả năng deploy trực tiếp lên Vercel.
+
+Link: portfolio-minh-five.vercel.app
 
 ## Features
 
